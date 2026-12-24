@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1e293d">
+<title>Infinite Unicode Safari V4</title>
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<main id="field" aria-label="Safari world. Drag to explore and select an animal to collect it.">
+  <canvas id="terrain" aria-hidden="true"></canvas>
+  <div id="skyGrid"></div>
+  <div id="shade"></div>
+  <div id="trail"></div>
+  <div id="stage"></div>
+  <div id="particles" aria-hidden="true"></div>
+  <div id="scanPulse"></div>
+</main>
+<div id="hud">
+  <div id="profile">
+    <button class="frame" id="playerBtn" title="Journey statistics" aria-label="Journey statistics">
+      <span id="portrait" data-art="ranger"></span>
+      <span id="playerInfo">
+        <span id="gameTitle" aria-label="Infinite Unicode Safari">Unicode <em>Safari</em></span>
+        <span id="levelLine"><span id="levelStat">Lv. 1</span><span class="meter"><i id="xpBar"></i></span><span id="xpText">0 / 45 XP</span></span>
+      </span>
+    </button>
+    <button class="frame" id="questBtn" title="View quests">
+      <span class="qTop"><span data-art="trophy"></span><span id="questName"></span><span id="questProgress"></span></span>
+      <span id="questText"></span>
+      <span class="meter"><i id="questBar"></i></span>
+    </button>
+  </div>
+  <button class="frame" id="biomeBtn" title="Biome atlas"><span id="timeArt" data-art="sun"></span><span id="biomeBadge">Meadow</span></button>
+  <div id="counts">
+    <button class="frame" id="findBtn" title="Animals collected"><span data-art="paw"></span><span><b id="foundStat">0</b><small>Found</small></span></button>
+    <button class="frame" id="stepsBtn" title="Journey statistics"><span data-art="boots"></span><span><b id="distanceStat">0</b><small>Steps</small></span></button>
+    <button class="frame square" id="optionsBtn" title="Settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M9 1h6v3h2V3h3v2h2v3h-2v2h3v5h-3v2h2v3h-2v2h-3v-2h-2v3H9v-3H7v2H4v-2H2v-3h2v-2H1v-5h3V8H2V5h2V3h3v1h2zm1 6v1H8v2H7v4h1v2h2v1h4v-1h2v-2h1v-4h-1V8h-2V7z"/></svg></button>
+  </div>
+  <nav id="dock" class="frame" aria-label="Safari tools">
+    <button id="scanBtn" title="Scan for rare animals (1)"><kbd>1</kbd><span data-art="scan"></span>Scan</button>
+    <button id="pediaBtn" title="Animalpedia and quests (2)"><kbd>2</kbd><span data-art="book"></span>Journal</button>
+    <button id="mapBtn" title="World map and travel (3)"><kbd>3</kbd><span data-art="map"></span>Map</button>
+    <button id="autoBtn" title="Toggle auto-glide (Space or 4)" aria-pressed="false"><kbd>4</kbd><span data-art="glide"></span>Glide</button>
+    <button id="photoBtn" title="Photo mode (P or 5)"><kbd>5</kbd><span data-art="camera"></span>Photo</button>
+    <button id="packBtn" title="Open your field pack (6)"><kbd>6</kbd><span data-art="pack"></span>Pack</button>
+  </nav>
+  <div id="lowerLeft">
+    <div class="frame" id="zoom">
+      <button id="minus" aria-label="Zoom out" title="Zoom out (-)">−</button>
+      <button id="scaleBtn" aria-label="Reset zoom" title="Reset zoom (0)">1×</button>
+      <button id="plus" aria-label="Zoom in" title="Zoom in (+)">+</button>
+    </div>
+    <button class="frame square" id="helpBtn" aria-label="Help and controls" title="Help (?)">?</button>
+  </div>
+  <button id="miniMap" class="frame" aria-label="Open nearby map">
+    <canvas width="148" height="102" id="radar"></canvas>
+    <span id="coordStat"></span>
+  </button>
+  <div id="guide"><span id="guideDrag">Drag to explore</span><i> • </i><span id="guidePick">Click animals to collect</span></div>
+  <div class="frame" id="track" hidden>
+    <b id="headingArrow" aria-hidden="true"></b><span id="trackName"></span><em id="trackRange"></em>
+    <button id="follow" title="Glide to target (G)">Glide</button>
+    <button id="dismiss" aria-label="Stop tracking" title="Stop tracking (Esc)">×</button>
+  </div>
+</div>
+<div id="photoTools" hidden>
+  <button class="frame" id="exitPhoto">Exit</button>
+  <button class="frame primary" id="shutter"><span data-art="camera"></span>Save PNG</button>
+  <button class="frame" id="hidePhoto" title="Tap the field to show tools again">Hide UI</button>
+</div>
+<dialog id="panel" aria-labelledby="heading">
+  <header><span id="headArt"></span><h2 id="heading"></h2><button id="closeBtn" aria-label="Close">×</button></header>
+  <div id="tabs"></div>
+  <div id="content"></div>
+</dialog>
+<input hidden type="file" id="loadFile" accept="application/json,.json">
+<div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+<noscript>Turn on JavaScript to play Infinite Unicode Safari.</noscript>
+<script>
+'use strict';
+/*JS*/
+</script>
+<!-- Embedded font licences
+/*OFL*/
+-->
+</body>
+</html>

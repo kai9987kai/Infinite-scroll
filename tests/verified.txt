@@ -1,0 +1,44 @@
+Infinite Unicode Safari V4
+24 December 2026
+
+Python 3.12.16 on Linux
+Playwright for Python 1.62.0
+Headless Chromium 158.0.8127.0
+V4 HTML SHA-256  004d41682662955aa9e3069289f4554bde5e032d933c0b3e0d8879c25d62c034
+V3 HTML SHA-256  64b96c8f29566001ab45d50c25f722bc6d9c05a601b12aaf88a4212b097a8713
+
+A separate local-file launch with the browser offline logged zero external
+HTTP(S) requests, zero page errors and 18 distinct rasterised animal sprites.
+Phone sizes and touch input were emulated in Chromium. Physical phones,
+Safari and Firefox were outside this run.
+
+The regression suite served the standalone HTML over loopback.
+The following is its unedited unittest output.
+
+test_all_quests_paid_once (__main__.Safari.test_all_quests_paid_once) ... ok
+test_camp_layout_has_clear_targets (__main__.Safari.test_camp_layout_has_clear_targets) ... ok
+test_collection_rewards_and_duplicate_after_reload (__main__.Safari.test_collection_rewards_and_duplicate_after_reload) ... ok
+test_constrained_storage_and_motion (__main__.Safari.test_constrained_storage_and_motion) ... ok
+test_daily_trio_only_pays_once (__main__.Safari.test_daily_trio_only_pays_once) ... ok
+test_drag_does_not_collect_and_zoom_does_not_earn_steps (__main__.Safari.test_drag_does_not_collect_and_zoom_does_not_earn_steps) ... ok
+test_export_reset_cancel_reset_and_import (__main__.Safari.test_export_reset_cancel_reset_and_import) ... ok
+test_guided_glide_stops_without_collecting (__main__.Safari.test_guided_glide_stops_without_collecting) ... ok
+test_keyboard_glide_and_camp (__main__.Safari.test_keyboard_glide_and_camp) ... ok
+test_malformed_save_does_not_break_exploration (__main__.Safari.test_malformed_save_does_not_break_exploration) ... ok
+test_map_pins_and_biome_travel (__main__.Safari.test_map_pins_and_biome_travel) ... ok
+test_photo_works_without_network (__main__.Safari.test_photo_works_without_network) ... ok
+test_scanner_and_classic (__main__.Safari.test_scanner_and_classic) ... ok
+test_search_track_catch_and_favourite (__main__.Safari.test_search_track_catch_and_favourite) ... ok
+test_sky_party_and_saved_preferences (__main__.Safari.test_sky_party_and_saved_preferences) ... ok
+test_touch_and_responsive_panels (__main__.Safari.test_touch_and_responsive_panels) ... ok
+test_unbounded_travel_and_recycled_nodes (__main__.Safari.test_unbounded_travel_and_recycled_nodes) ... ok
+test_v3_biome_bands_and_level_boundaries (__main__.Safari.test_v3_biome_bands_and_level_boundaries) ... ok
+test_v3_migration_preserves_origin_and_v4_takes_priority (__main__.Safari.test_v3_migration_preserves_origin_and_v4_takes_priority) ... ok
+test_v3_quest_contract (__main__.Safari.test_v3_quest_contract) ... ok
+test_v3_species_and_objects (__main__.Safari.test_v3_species_and_objects) ... ok
+test_world_object_actions (__main__.Safari.test_world_object_actions) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 27.806s
+
+OK
